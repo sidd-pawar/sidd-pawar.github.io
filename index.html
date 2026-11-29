@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siddhesh Pawar — Data Scientist & Data Engineer</title>
+  <meta name="description" content="Sidd Pawar — data scientist and data engineer in Melbourne. Pipelines, ML and GenAI tools that turn week-long work into minutes.">
+  <meta property="og:title" content="Siddhesh Pawar — Data Scientist & Data Engineer">
+  <meta property="og:description" content="The route from Mumbai to Melbourne: pipelines, ML and GenAI.">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top"><span class="photo mini"><img src="assets/profile.jpg" alt="Photo of Siddhesh Pawar" onerror="this.remove()"><b>SP</b></span><span>siddhesh<i>.</i>pawar</span></a>
+    <nav class="pill" aria-label="Sections">
+      <span class="pill-ind"></span>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#impact">Impact</a>
+      <a href="#notes">Notes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme" aria-label="Toggle light or dark theme"><span></span></button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="me">
+        <span class="photo big"><img src="assets/profile.jpg" alt="Photo of Siddhesh Pawar" onerror="this.remove()"><b>SP</b></span>
+        <div>
+          <p class="me-name">Siddhesh Pawar <span>· Sidd</span></p>
+          <p class="me-role">Data Scientist &amp; Data Engineer · Melbourne, VIC</p>
+          <p class="me-status"><span class="live"></span>Open to graduate &amp; junior roles</p>
+        </div>
+      </div>
+      <h1 class="display">I build the roads<br><span class="hl">your data travels on.</span></h1>
+      <p class="lede">I'm Sidd — a data scientist and engineer. I build pipelines, ML models and GenAI tools that turn week-long manual work into answers in minutes. <strong class="hl-soft">I make data move faster and businesses decide smarter.</strong></p>
+      <div class="cta">
+        <a class="btn primary magnet" href="#projects">See my work ↓</a>
+        <a class="btn" href="#journey">Follow the route</a>
+        <a class="btn" href="assets/Siddhesh_Pawar_Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+      </div>
+    </div>
+    <div class="hero-route" id="heroRoute">
+      <svg>
+        <path class="r-glow"/><path class="r-line"/>
+        <g class="r-stations"></g>
+        <circle class="r-traveller" r="6" cx="-20" cy="-20"/>
+      </svg>
+      <div class="r-labels"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="wrap about">
+      <div class="reveal">
+        <p class="kicker">About</p>
+        <h2 class="title">I make slow data <span class="hl">fast, correct and trusted.</span></h2>
+        <p class="body">I have about 1.3 years of industry experience in financial services and consulting, plus a Master of Data Science from Monash. I've automated regulatory reporting, put GPT models in front of real customer emails, and led the data work on a heat-safety routing engine for Melbourne.</p>
+        <p class="body">I'm equally happy gathering requirements with a CEO, writing the BRD and user stories, or writing the PySpark job — being the person who can do both is what I enjoy most.</p>
+        <div class="skills">
+          <div><h3>Data engineering</h3><ul><li>Python, SQL, R</li><li>PySpark, Kafka, Airflow</li><li>MS SQL Server, MySQL, Oracle</li><li>AWS, Git</li></ul></div>
+          <div><h3>ML &amp; AI</h3><ul><li>PyTorch, scikit-learn</li><li>NLP &amp; GenAI / LLMs</li><li>Recommendation systems</li><li>Credit-risk modelling</li></ul></div>
+          <div><h3>Analytics</h3><ul><li>Power BI, Tableau</li><li>Apache Superset</li><li>R Shiny</li><li>JIRA, Confluence, Miro</li></ul></div>
+        </div>
+      </div>
+      <aside class="profile reveal">
+        <span class="photo lg"><img src="assets/profile.jpg" alt="Photo of Siddhesh Pawar" onerror="this.remove()"><b>SP</b></span>
+        <h3>Siddhesh Pawar</h3>
+        <p class="muted">📍 Melbourne, VIC</p>
+        <div class="badges"><span>🏆 CTO Spot Award</span><span>Master of Data Science</span><span>~1.3 yrs industry</span><span>Post-study work rights</span></div>
+        <p class="muted small">Want the full details? Grab my résumé or connect with me directly.</p>
+        <div class="row">
+          <a class="btn primary" href="assets/Siddhesh_Pawar_Resume.pdf" target="_blank" rel="noopener">Download résumé ↓</a>
+          <a class="btn js-linkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="s-row reveal">
+        <div><p class="kicker">Projects</p><h2 class="title">Selected <span class="hl">work.</span></h2></div>
+        <a class="link js-github" href="#" target="_blank" rel="noopener">More on GitHub ↗</a>
+      </div>
+      <div class="proj-grid" id="projectList"></div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="section" id="journey">
+    <div class="wrap">
+      <div class="j-head reveal">
+        <p class="kicker">The journey</p>
+        <h2 class="title">Mumbai → Melbourne.<br><span class="hl">The full route.</span></h2>
+        <p>Scroll to travel the road. Hover over a card to see where each stop led.</p>
+      </div>
+      <div class="road" id="road">
+        <svg class="road-svg"><path class="road-bg"/><path class="road-fg"/></svg>
+        <div class="traveller"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- IMPACT -->
+  <section class="section" id="impact">
+    <div class="wrap">
+      <div class="reveal">
+        <p class="kicker">Impact</p>
+        <h2 class="title">The numbers <span class="hl">ledger.</span></h2>
+      </div>
+      <div class="impact-grid" id="metrics"></div>
+      <div class="card turn reveal spot">
+        <p class="type">Credit-risk reporting turnaround · NeoGrowth</p>
+        <div class="turn-row"><span>Before</span><div class="bar before"><i></i></div><span>1 week</span></div>
+        <div class="turn-row"><span>After</span><div class="bar after"><i></i></div><span>15 min</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTES (blog) -->
+  <section class="section" id="notes">
+    <div class="wrap">
+      <div class="s-row reveal">
+        <div><p class="kicker">Notes</p><h2 class="title">Things I'm <span class="hl">learning.</span></h2></div>
+        <a class="link" href="blog.html">All notes →</a>
+      </div>
+      <p class="muted reveal">Short write-ups on what I read, build, discuss and attend.</p>
+      <div class="notes-grid" id="latestNotes"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="wrap reveal">
+      <p class="kicker">Contact</p>
+      <h2 class="title">Next stop:<br><span class="hl">your team.</span></h2>
+      <p>I'm looking for graduate and junior roles in data science, data engineering and AI in Melbourne. Happy to chat about a role, a project or a good dataset.</p>
+      <div class="cta">
+        <button class="btn primary magnet js-copy">Copy email</button>
+        <a class="btn js-mail" href="#">Email ↗</a>
+        <a class="btn js-linkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn js-github" href="#" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <footer><div class="wrap"><span>© <span class="js-year"></span> Siddhesh Pawar</span><span>Hand-built · HTML, CSS &amp; JS · Melbourne</span></div></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
