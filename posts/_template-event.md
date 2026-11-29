@@ -1,5 +1,5 @@
 ---
-title: "Event notes — NAME OF MEETUP"
+title: "Event notes: NAME OF MEETUP"
 category: Event
 tags: [meetup, melbourne]
 summary: "What the talk covered, three takeaways, and one thing I'll try."
@@ -18,7 +18,7 @@ One or two sentences in your own words.
 3. ...
 
 ## What I'll try
-A concrete next step — e.g. "add data-quality checks to FinGuard".
+A concrete next step, e.g. "add data-quality checks to my project".
 
 ```python
 import pandas as pd

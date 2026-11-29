@@ -208,6 +208,6 @@
   buildHero(); layoutRoad();
   document.fonts?.ready.then(layoutRoad);
   addEventListener('load', layoutRoad);
-  // cards change height when outcomes open — keep the road aligned
+  // cards change height when outcomes open - keep the road aligned
   if ('ResizeObserver' in window) new ResizeObserver(() => layoutRoad()).observe(road);
 })();

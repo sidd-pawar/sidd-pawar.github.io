@@ -24,7 +24,7 @@
     const p = posts[i];
     const md = await (await fetch(`posts/${p.slug}.md`, { cache: 'no-store' })).text();
     const body = md.replace(/^---[\s\S]*?\n---\s*/, '');
-    document.title = `${p.title} — Siddhesh Pawar`;
+    document.title = `${p.title} | Siddhesh Pawar`;
     const newer = posts[i - 1], older = posts[i + 1];
     art.insertAdjacentHTML('beforeend', `
       <div class="nm" style="margin-top:36px"><span>${fmtDate(p.date)}</span><span class="cat cat-${slugify(p.category)}">${p.category}</span></div>

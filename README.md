@@ -11,14 +11,14 @@ js/home.js        animations: hero route, scroll-drawn road, counters
 js/common.js      theme toggle, nav, reveal, helpers
 css/style.css     all styling (colours are at the top)
 posts/*.md        blog posts in Markdown
-posts/index.json  list of posts (generated — don't edit by hand)
+posts/index.json  list of posts (generated - don't edit by hand)
 tools/posts.py    creates posts and rebuilds the index
-assets/           résumé PDF and images
+assets/           resume PDF and images
 ```
 
 ---
 
-## Part 1 — Run it on your Mac (local)
+## Part 1 - Run it on your Mac (local)
 
 **Step 1. Put the folder somewhere sensible**
 Unzip it to, for example, `~/Desktop/siddpawar/sidd-pawar.github.io`.
@@ -41,7 +41,7 @@ Open the folder in VS Code (`code .`). Change something in `js/data.js` (your Li
 
 - Add or remove a journey stop → edit the `journey` list. The road redraws itself.
 - Change colours → the `:root` block at the top of `css/style.css`.
-- Replace the résumé → overwrite `assets/Siddhesh_Pawar_Resume.pdf` (keep the name).
+- Replace the resume → overwrite `assets/Siddhesh_Pawar_Resume.pdf` (keep the name).
 - Profile photo → save a square, well-lit headshot as `assets/profile.jpg` (about 600×600). Until it exists, your initials show instead.
 - Change the accent colour → edit `--accent` / `--accent-2` at the top of `css/style.css` (a few alternatives are listed there).
 
@@ -65,7 +65,7 @@ Images: put them in `assets/img/` and use `![caption](assets/img/photo.jpg)`.
 
 ---
 
-## Part 2 — Put it on GitHub Pages (free)
+## Part 2 - Put it on GitHub Pages (free)
 
 Do this once you're happy with it locally.
 
